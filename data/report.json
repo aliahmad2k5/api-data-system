@@ -1,9 +1,9 @@
 {
     "crypto": {
-        "bitcoin": 73950,
-        "ethereum": 2318.0
+        "bitcoin": 73996,
+        "ethereum": 2318.19
     },
     "weather": {
-        "temperature": 32.5
+        "temperature": 32.9
     }
 }
